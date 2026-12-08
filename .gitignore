@@ -3,3 +3,6 @@
 
 # Adding VisualStudio folder
 .vs/
+
+# Adding all .exe files
+*.exe
