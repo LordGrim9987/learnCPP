@@ -15,7 +15,6 @@
                 "-Wconversion",
                 "-Wsign-conversion",
                 "-Werror",
-                "-g",
                 "${fileDirname}\\*.cpp",
                 "-o",
                 "${fileDirname}\\${fileBasenameNoExtension}.exe"

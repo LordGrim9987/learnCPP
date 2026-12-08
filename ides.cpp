@@ -23,6 +23,6 @@ void ides()
     " 4. **Compile**:\n" <<
     "    Recompiles a single source-code file (regardless of whether it has been cached previously). This option does not invoke the linker or produces an executable.\n" <<
     " 5. **Run/Start**:\n" <<
-    "    Executes the executable from a prior build. Some IDEs like Visual Studio) will invoke a “build” before doing a “run” to ensure you are running the latest version of your code. "     
+    "    Executes the executable from a prior build. Some IDEs like Visual Studio may invoke a \"build\" before doing a \"run\" to ensure you are running the latest version of your code. "     
     << std::endl;
 }

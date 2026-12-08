@@ -35,6 +35,8 @@ int main()
     << std::endl;
 
     ides();
+    
+    compilerOptions();
 
     return 0;
 }
