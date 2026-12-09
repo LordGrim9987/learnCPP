@@ -16,13 +16,12 @@ int main()
     "\n\nThe full process of converting source code files into an executable that can be run is called **Building**." <<
     " Build Process :-\n\n" <<
     " 1. First the preprocessor is called. It parses your preprocessor directives serially top-to-down from the first .cpp or .hpp file to the last.\n" <<
-    " It removes comments from the source code files, and includes the libraries in place where there are '#include <library>' directives in the source code.\n" <<
+    "  It removes comments from the source code files, and includes the libraries in place where there are '#include <library>' directives in the source code.\n" <<
     " 2. Then the compiler checks your C++ code (.cpp and .hpp files) to make sure it follows the rules of the C++ language.\n" <<
-    " If it does not, the compiler will give you an error (and the corresponding line number) to help pinpoint what needs fixing.\n" <<
-    " The compilation process will also be aborted until the error is fixed.\n" <<
-    " 3. Then compiler translates your C++ code into machine language instructions.\n" <<
-    " These instructions are stored in an intermediate file called an object file (<name>.o or <name.obj>, where name is the same name as the .cpp file it was produced from).\n" <<
-    " The object file also contains other data that is required or useful in subsequent steps (including data needed by the linker, and for debugging ).\n" <<
+    "  If it does not, the compiler will give you an error (and the corresponding line number) to help pinpoint what needs fixing.\n" <<
+    " 3. Then the compiler translates your C++ code into machine language instructions.\n" <<
+    " These instructions are stored in an intermediate file called an object file (<name>.o or <name>.obj, where <name> refers to the same name as that of the .cpp file it was produced from).\n" <<
+    " The object files also contain other data that is required or useful in subsequent steps (including data needed by the linker, and for debugging ).\n" <<
     " 4. After the compiler has successfully finished, another program called the linker kicks in.\n" <<
     " The linker combines all of the object files and produces the desired output file (such as an .exe file).\n" <<
     " This process is called linking. If any step in the linking process fails, the linker will generate an error message describing the issue and then abort.\n" <<
