@@ -5,11 +5,11 @@ int main()
 {
     std::cout <<
     "* Your program (project) should contain one main.cpp which will be the primary" <<
-    " source file of the whole project This main.cpp will contain the 'int main()' function.\n" <<
+    " source file of the whole project. This main.cpp will contain the 'int main()' function.\n" <<
     "* Your whole program/project can have only one 'int main()' function within the entire project scope" <<
-    " since the main function is where the execution begins."
+    " since the main function is where the execution begins.\n"
     "* You can also rename main.cpp to '<project_name>.cpp', i.e. name the primary/" <<
-    " main source file of the project after the name of the project itself"
+    "main source file of the project after the name of the project itself."
     << std::endl;
 
     std::cout <<

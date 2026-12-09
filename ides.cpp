@@ -5,10 +5,10 @@ void ides()
 {
     std::cout <<
     "\n\nA *Workspace* in VSCode, or a *Solution* in Visual Studio, can contain multiple projects.\n" <<
-    " Each project corresponds to a program, and has its own folder wsithin the Workspace/Solution.\n" <<
-    " You typically can have multiple project folders within a single Workspace/Solution if they're related.\n" <<
-    " Like each level in a game corresponding to one Project/Program within the Workspace/Solution.\n" <<
-    " The Workspace/Solution here corresponds to the game."
+    "Each project corresponds to a program, and has its own folder wsithin the Workspace/Solution.\n" <<
+    "You typically can have multiple project folders within a single Workspace/Solution if they're related.\n" <<
+    "Like each level in a game corresponding to one Project/Program within the Workspace/Solution.\n" <<
+    "The Workspace/Solution here corresponds to the whole game containing the project levels."
     << std::endl;
 
     std::cout <<
